@@ -139,13 +139,16 @@ Exploring machine learning approaches for heart disease prediction and understan
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=reddyprasadbusagani1-ops&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=reddyprasadbusagani1-ops&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=reddyprasadbusagani1-ops&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=reddyprasadbusagani1-ops&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 
 ## 📈 Contribution Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=reddyprasadbusagani1-ops&theme=tokyo-night)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=reddyprasadbusagani1-ops&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
 
 ## 📫 Connect With Me
 
