@@ -1,8 +1,4 @@
 
-<!-- ====================================================== -->
-<!-- REDDY PRASAD | PROFESSIONAL GITHUB PROFILE README      -->
-<!-- ====================================================== -->
-
 <h1 align="center">Hi there, I'm Reddy Prasad 👋</h1>
 
 <h3 align="center">
@@ -232,35 +228,24 @@ Exploring machine learning approaches for heart disease prediction and understan
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=reddyprasadbusagani1-ops&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-    height="180"
-    alt="Reddy Prasad GitHub Statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=reddyprasadbusagani1-ops&layout=compact&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="Most Used Programming Languages"
-  />
+  <img src="./profile/stats.svg" height="180" alt="GitHub Statistics"/>
+  <img src="./profile/top-langs.svg" height="180" alt="Top Languages"/>
 </p>
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=reddyprasadbusagani1-ops&theme=tokyo-night&hide_border=true&area=true"
-    width="100%"
-    alt="GitHub Contribution Activity Graph"
-  />
-</p>
+---
 
 ## 🐍 GitHub Contribution Snake
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reddyprasadbusagani1-ops/reddyprasadbusagani1-ops/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reddyprasadbusagani1-ops/reddyprasadbusagani1-ops/output/github-contribution-grid-snake.svg"/>
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/reddyprasadbusagani1-ops/reddyprasadbusagani1-ops/output/github-contribution-grid-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/reddyprasadbusagani1-ops/reddyprasadbusagani1-ops/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/reddyprasadbusagani1-ops/reddyprasadbusagani1-ops/output/github-contribution-grid-snake.svg"/>
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/reddyprasadbusagani1-ops/reddyprasadbusagani1-ops/output/github-contribution-grid-snake.svg"
+      width="100%"/>
   </picture>
 </p>
 
@@ -303,9 +288,7 @@ Exploring machine learning approaches for heart disease prediction and understan
 </p>
 
 <p align="center">
-  ⭐ Thanks for visiting my GitHub profile! 
+  ⭐ Thanks for visiting my GitHub profile!
   <br/>
   Feel free to explore my repositories, share feedback, collaborate, and connect with me.
 </p>
-
-<!-- END OF README -->
