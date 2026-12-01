@@ -1,105 +1,311 @@
-\# Hi there, I'm Reddy Prasad 👋\
-\
-🎓 B.Tech Student in Artificial Intelligence & Data Science  \
-💻 Aspiring Software Engineer | AI/ML Enthusiast | Web Development Learner\
-\
-I enjoy building practical projects, solving programming problems, exploring emerging technologies, and continuously improving my technical skills.\
-present like this next future adds\
-\## 👨‍💻 About Me\
-\
-\- 🎓 Pursuing B.Tech in Artificial Intelligence & Data Science\
-\- 🧠 Learning Artificial Intelligence, Machine Learning, Data Science, and Algorithms\
-\- 💻 Practicing Python, Java, and Full Stack Web Development\
-\- 🏆 Team Leader of \*\*CodeNova\*\*, selected at the institutional level for SIH 2026\
-\- ❤️ Research Interest: \*\*Heart Disease Prediction and Explainable Personalized Decision Support\*\*\
-\- 🤝 Open to collaboration, internships, and real-world technology projects\
-\
-\## 🏆 Achievement\
-\
-\- 🥇 \*\*CodeNova, SIH 2026:\*\* Team Leader; project selected at the institutional level.\
-\
-\## 🚀 Projects & Academic Lab Repositories\
-\
-\### 🌐 Web Development\
-\
-\- 🎨 [Manjunath Art Studio Website]\(https\://exact-screen-show-52.lovable.app): an interactive art portfolio with gallery categories, image filters, WhatsApp enquiry options, and English/Telugu support.\
-\- A bilingual artist portfolio website showcasing traditional Indian artwork, with category filters, custom artwork enquiries, and WhatsApp integration.\
-\- lovable artist-portfolio web-development indian-art\
-\- 🌐 [Full Stack Development-I Lab]\(https\://github.com/reddyprasadbusagani1-ops/Full-Stack-Development-1): HTML, CSS, JavaScript, and front-end development practicals.\
-\- ⚛️ [Full Stack Development-II Lab]\(https\://github.com/reddyprasadbusagani1-ops/Full-Stack-Development-II-Lab): React, Node.js, Express.js, MySQL, and Git/GitHub practicals.\
-\
-\### 🤖 Artificial Intelligence & Machine Learning\
-\
-\- 🧠 [Artificial Intelligence Lab]\(https\://github.com/reddyprasadbusagani1-ops/Artificial-Intelligence-Lab): AI algorithms and practical implementations.\
-\- 📈 [Machine Learning Lab]\(https\://github.com/reddyprasadbusagani1-ops/Machine-Learning-Lab): machine learning algorithms and hands-on experiments.\
-\- 📊 [Data Science Using Python Lab]\(https\://github.com/reddyprasadbusagani1-ops/Data-Science-Using-Python-Lab): Python-based data analysis and data science practicals.\
-\
-\### 💻 Programming & Algorithms\
-\
-\- 🐍 [Python Programming Lab]\(https\://github.com/reddyprasadbusagani1-ops/python-lab): Python programs and academic exercises.\
-\- ☕ [Java OOP Lab]\(https\://github.com/reddyprasadbusagani1-ops/Java-OOP-Lab): object-oriented programming concepts and Java practicals.\
-\- 🧩 [Advanced Data Structures and Algorithm Analysis Lab]\(https\://github.com/reddyprasadbusagani1-ops/Advanced-Data-Structures-Algorithm-Analysis-Lab1): data structures, algorithm design, and implementation exercises.\
-\
-\### 🗄️ Data Warehousing & Data Mining\
-\
-\- 📉 [Data Warehousing and Data Mining Lab]\(https\://github.com/reddyprasadbusagani1-ops/Data-Warehousing-and-Data-Mining-Lab): data preprocessing, association rules, classification, clustering, dimensionality reduction, and WEKA-based experiments.\
-\
-\## ❤️ Research Interest\
-\
-\*\*Heart Disease Prediction and Explainable Personalized Decision Support\*\*\
-\
-Exploring machine learning approaches for heart disease prediction and understandable, personalized decision support, with a focus on explainability and responsible AI.\
-\
-\## 🛠️ Skills & Technologies\
-\
-\| Category | Skills |\
-\|---|---|\
-\| \*\*Languages\*\* | Python, Java, SQL, JavaScript, TypeScript |\
-\| \*\*Web Development\*\* | HTML5, CSS3, React.js, Node.js, Express.js |\
-\| \*\*Computer Science\*\* | Data Structures & Algorithms, OOP, Database Fundamentals, Machine Learning Fundamentals |\
-\| \*\*Tools\*\* | Git, GitHub, Visual Studio Code, WEKA |\
-\
-\## 🧰 Languages & Tools\
-\
-![Python]\(https\://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)\
-![Java]\(https\://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)\
-![SQL]\(https\://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)\
-![HTML5]\(https\://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)\
-![CSS3]\(https\://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)\
-![JavaScript]\(https\://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)\
-![React]\(https\://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)\
-![TypeScript]\(https\://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)\
-![Node.js]\(https\://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)\
-![Express.js]\(https\://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)\
-![Git]\(https\://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)\
-![GitHub]\(https\://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)\
-\## 🎯 Goals\
-\
-\- Strengthen programming and problem-solving skills\
-\- Build practical software and AI/ML projects\
-\- Develop full-stack web applications\
-\- Contribute to collaborative and open-source projects\
-\- Prepare for software engineering and data science internships\
-\
-\## 📊 GitHub Statistics\
-\
-![GitHub Stats]\(https\://github-readme-stats.vercel.app/api?username=reddyprasadbusagani1-ops&show_icons=true&theme=tokyonight&hide_border=true)\
-\
-![Top Languages]\(https\://github-readme-stats.vercel.app/api/top-langs/?username=reddyprasadbusagani1-ops&layout=compact&theme=tokyonight&hide_border=true)\
-\
-\## 📈 Contribution Activity\
-\
-![GitHub Activity Graph]\(https\://github-readme-activity-graph.vercel.app/graph?username=reddyprasadbusagani1-ops&theme=tokyo-night)\
-\
-\## 📫 Connect With Me\
-\
-\- 💻 GitHub: [@reddyprasadbusagani1-ops]\(https\://github.com/reddyprasadbusagani1-ops)\
-\- 📧 Email: [reddyprasadbusagani1@gmail.com]\(mailto:reddyprasadbusagani1@gmail.com)\
-\- 💼 LinkedIn: [Reddy Prasad]\(https\://www\.linkedin.com/in/reddy-prasad-b-a02a703bb/)\
-\- 📸 Instagram: [@krishna_busagani]\(https\://www\.instagram.com/krishna_busagani/)\
-\
-![Profile Views]\(https\://komarev.com/ghpvc/?username=reddyprasadbusagani1-ops&color=blueviolet&style=flat-square)\
-\
-\---\
-\
-⭐ Thanks for visiting my profile! Feel free to explore my repositories, share feedback, and connect with me.\
+
+<!-- ====================================================== -->
+<!-- REDDY PRASAD | PROFESSIONAL GITHUB PROFILE README      -->
+<!-- ====================================================== -->
+
+<h1 align="center">Hi there, I'm Reddy Prasad 👋</h1>
+
+<h3 align="center">
+  B.Tech Artificial Intelligence & Data Science Student
+</h3>
+
+<h3 align="center">
+  Aspiring Software Engineer | AI/ML Enthusiast | Full Stack Developer
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Practical+Software+Projects;Exploring+AI%2C+ML+%26+Generative+AI;Learning+Full+Stack+Development;Practicing+DSA+%26+Problem+Solving;Learning+Every+Day+%F0%9F%9A%80" alt="Typing Animation"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/reddyprasadbusagani1-ops">
+    <img src="https://komarev.com/ghpvc/?username=reddyprasadbusagani1-ops&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square" alt="Profile Views"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/reddyprasadbusagani1-ops">GitHub</a> •
+  <a href="https://www.linkedin.com/in/reddy-prasad-b-a02a703bb/">LinkedIn</a> •
+  <a href="mailto:reddyprasadbusagani1@gmail.com">Email</a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a B.Tech student specializing in Artificial Intelligence and Data Science, passionate about software development, artificial intelligence, and emerging technologies.
+
+- 🎓 Pursuing B.Tech in Artificial Intelligence & Data Science.
+- 💻 Aspiring Software Engineer with an interest in AI/ML.
+- 🧠 Exploring Artificial Intelligence, Machine Learning, Data Science, and Generative AI.
+- 🐍 Practicing Python, Java, SQL, and JavaScript.
+- 🌐 Learning Full Stack Web Development.
+- 🏆 Team Leader of **CodeNova**, selected at the institutional level for SIH 2026.
+- ❤️ Research Interest: **Heart Disease Prediction and Explainable Personalized Decision Support**.
+- 🤝 Open to internships, collaboration, and real-world technology projects.
+
+## 🔭 Currently Working On
+
+| Area | Current Focus |
+|---|---|
+| 🤖 Generative AI | DocuMind AI – Intelligent Document Assistant |
+| 🌍 Web Development | Travel & Tourism Website |
+| ❤️ Research | Heart Disease Prediction and Explainable Decision Support |
+| 💻 Programming | Python, Java, JavaScript, and SQL |
+| 🧩 Problem Solving | HackerRank and NeetCode |
+| 🧠 AI/ML | Machine Learning and Deep Learning implementations |
+
+---
+
+## 🏆 Achievements
+
+- 🥇 **Smart India Hackathon 2026:** Team Leader of Team CodeNova; selected at the institutional level.
+- 📜 Completed NPTEL certification.
+- 🗄️ Earned HackerRank SQL Basic and Intermediate certifications.
+- 🤖 Completed Eduskills Generative AI course.
+- 💻 Continuously improving technical and problem-solving skills.
+
+---
+
+## 🚀 Projects & Academic Lab Repositories
+
+### 🌐 Web Development
+
+**1. Manjunath Art Studio Website**
+
+- Interactive bilingual artist portfolio.
+- Artwork gallery with multiple categories.
+- Custom artwork enquiry functionality.
+- WhatsApp integration and English/Telugu support.
+
+🔗 [Visit Website](https://exact-screen-show-52.lovable.app)
+
+**2. Full Stack Development-I Lab**
+
+HTML, CSS, JavaScript, and frontend development practicals.
+
+🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Full-Stack-Development-1)
+
+**3. Full Stack Development-II Lab**
+
+React, Node.js, Express.js, MySQL, and Git/GitHub practicals.
+
+🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Full-Stack-Development-II-Lab)
+
+### 🤖 Artificial Intelligence & Machine Learning
+
+**4. Artificial Intelligence Lab**
+
+AI algorithms and practical implementations.
+
+🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Artificial-Intelligence-Lab)
+
+**5. Machine Learning Lab**
+
+Machine learning algorithms and hands-on experiments.
+
+🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Machine-Learning-Lab)
+
+**6. Data Science Using Python Lab**
+
+Python-based data analysis and data science practicals.
+
+🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Data-Science-Using-Python-Lab)
+
+### 💻 Programming & Algorithms
+
+**7. Python Programming Lab**
+
+Python programming exercises and academic practicals.
+
+🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/python-lab)
+
+**8. Java OOP Lab**
+
+Java programming and object-oriented programming concepts.
+
+🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Java-OOP-Lab)
+
+**9. Advanced Data Structures and Algorithm Analysis Lab**
+
+Data structures, algorithm design, and implementation exercises.
+
+🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Advanced-Data-Structures-Algorithm-Analysis-Lab1)
+
+### 🗄️ Data Warehousing & Data Mining
+
+**10. Data Warehousing and Data Mining Lab**
+
+Data preprocessing, association rules, classification, clustering, dimensionality reduction, and WEKA-based experiments.
+
+🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Data-Warehousing-and-Data-Mining-Lab)
+
+---
+
+## ❤️ Research Interest
+
+### Heart Disease Prediction and Explainable Personalized Decision Support
+
+Exploring machine learning approaches for heart disease prediction and understandable, personalized decision support, with a focus on explainability and responsible AI.
+
+**Research Focus:**
+
+- Machine Learning-based prediction.
+- Explainable Artificial Intelligence (XAI).
+- Personalized decision support.
+- Interpretable machine learning.
+- Responsible AI applications.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,mysql" alt="Programming Languages"/>
+</p>
+
+### Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" alt="Web Development"/>
+</p>
+
+### AI, ML & Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" alt="AI and ML"/>
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Developer Tools"/>
+</p>
+
+### Core Computer Science
+
+- Data Structures and Algorithms.
+- Object-Oriented Programming.
+- Database Management Systems.
+- Machine Learning Fundamentals.
+- REST APIs.
+- Problem Solving.
+
+---
+
+## 💡 Coding Practice & Problem Solving
+
+| Platform | Practice Areas |
+|---|---|
+| HackerRank | SQL, Python, JavaScript, Technical Assessments |
+| NeetCode | Data Structures and Algorithms |
+| GitHub | Projects, Version Control, and Collaboration |
+| Machine Learning Practice | Gradient Descent, Neural Networks, Deep Learning |
+
+**Current Practice Areas**
+
+- 🐍 Python programming exercises.
+- ☕ Java and Object-Oriented Programming.
+- 🗄️ SQL queries and database problems.
+- 🧩 DSA and algorithm challenges.
+- 🤖 Machine learning implementations.
+- 💻 Technical and coding assessments.
+
+---
+
+## 📜 Certifications & Professional Learning
+
+- 🏅 NPTEL Certification.
+- 🏅 HackerRank SQL Basic Certificate.
+- 🏅 HackerRank SQL Intermediate Certificate.
+- 🤖 Eduskills Generative AI Course.
+- 📚 Hugging Face and Transformer Fundamentals.
+- 📚 LoRA and QLoRA.
+- 📚 Retrieval-Augmented Generation (RAG).
+- 📚 Vector Databases and AI Agents.
+- 📚 Prompt Engineering and Multimodal AI.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=reddyprasadbusagani1-ops&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    height="180"
+    alt="Reddy Prasad GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=reddyprasadbusagani1-ops&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Most Used Programming Languages"
+  />
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=reddyprasadbusagani1-ops&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
+</p>
+
+## 🐍 GitHub Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reddyprasadbusagani1-ops/reddyprasadbusagani1-ops/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reddyprasadbusagani1-ops/reddyprasadbusagani1-ops/output/github-contribution-grid-snake.svg"/>
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/reddyprasadbusagani1-ops/reddyprasadbusagani1-ops/output/github-contribution-grid-snake.svg"/>
+  </picture>
+</p>
+
+---
+
+## 🎯 Career Goals
+
+- Strengthen programming and problem-solving skills.
+- Master Data Structures and Algorithms.
+- Develop real-world AI/ML and Generative AI applications.
+- Build production-ready Full Stack applications.
+- Improve software engineering and system design fundamentals.
+- Contribute to collaborative and open-source projects.
+- Earn industry-recognized technical certifications.
+- Secure Software Development / AI-ML internships and placement opportunities.
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/reddyprasadbusagani1-ops">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/reddy-prasad-b-a02a703bb/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:reddyprasadbusagani1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.instagram.com/krishna_busagani/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>Learning Every Day | Building Every Day | Growing Every Day 🚀</b>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile! 
+  <br/>
+  Feel free to explore my repositories, share feedback, collaborate, and connect with me.
+</p>
+
+<!-- END OF README -->
