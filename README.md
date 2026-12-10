@@ -239,12 +239,14 @@ Exploring machine learning approaches for heart disease prediction and understan
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=reddyprasadbusagani1-ops&show_icons=true&include_all_commits=true&theme=github_dark&rank_icon=github" height="180" alt="GitHub Statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=reddyprasadbusagani1-ops&layout=compact&theme=github_dark" height="180" alt="Top Languages"/>
+  <img src="./profile/stats.svg" height="180" alt="GitHub Statistics"/>
+  <img src="./profile/top-langs.svg" height="180" alt="Top Languages"/>
 </p>
+
 
 ---
 
