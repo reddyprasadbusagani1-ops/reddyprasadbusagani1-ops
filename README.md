@@ -78,63 +78,45 @@ I'm a B.Tech student specializing in Artificial Intelligence and Data Science, p
 
 **2. Full Stack Development-I Lab**
 
-HTML, CSS, JavaScript, and frontend development practicals.
-
-🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Full-Stack-Development-1)
+HTML, CSS, JavaScript, and frontend development practicals.🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Full-Stack-Development-1)
 
 **3. Full Stack Development-II Lab**
 
-React, Node.js, Express.js, MySQL, and Git/GitHub practicals.
-
-🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Full-Stack-Development-II-Lab)
+React, Node.js, Express.js, MySQL, and Git/GitHub practicals.🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Full-Stack-Development-II-Lab)
 
 ### 🤖 Artificial Intelligence & Machine Learning
 
 **4. Artificial Intelligence Lab**
 
-AI algorithms and practical implementations.
-
-🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Artificial-Intelligence-Lab)
+AI algorithms and practical implementations.🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Artificial-Intelligence-Lab)
 
 **5. Machine Learning Lab**
 
-Machine learning algorithms and hands-on experiments.
-
-🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Machine-Learning-Lab)
+Machine learning algorithms and hands-on experiments.🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Machine-Learning-Lab)
 
 **6. Data Science Using Python Lab**
 
-Python-based data analysis and data science practicals.
-
-🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Data-Science-Using-Python-Lab)
+Python-based data analysis and data science practicals.🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Data-Science-Using-Python-Lab)
 
 ### 💻 Programming & Algorithms
 
 **7. Python Programming Lab**
 
-Python programming exercises and academic practicals.
-
-🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/python-lab)
+Python programming exercises and academic practicals.🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/python-lab)
 
 **8. Java OOP Lab**
 
-Java programming and object-oriented programming concepts.
-
-🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Java-OOP-Lab)
+Java programming and object-oriented programming concepts.🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Java-OOP-Lab)
 
 **9. Advanced Data Structures and Algorithm Analysis Lab**
 
-Data structures, algorithm design, and implementation exercises.
-
-🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Advanced-Data-Structures-Algorithm-Analysis-Lab1)
+Data structures, algorithm design, and implementation exercises.🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Advanced-Data-Structures-Algorithm-Analysis-Lab1)
 
 ### 🗄️ Data Warehousing & Data Mining
 
 **10. Data Warehousing and Data Mining Lab**
 
-Data preprocessing, association rules, classification, clustering, dimensionality reduction, and WEKA-based experiments.
-
-🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Data-Warehousing-and-Data-Mining-Lab)
+Data preprocessing, association rules, classification, clustering, dimensionality reduction, and WEKA-based experiments.🔗 [GitHub Repository](https://github.com/reddyprasadbusagani1-ops/Data-Warehousing-and-Data-Mining-Lab)
 
 ---
 
@@ -164,11 +146,9 @@ Exploring machine learning approaches for heart disease prediction and understan
   <img src="https://skillicons.dev/icons?i=python,java,js,mysql" alt="Programming Languages"/>
 </p>
 
-### Web Development
-
-<p>
+### Web Development<p>
   <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" alt="Web Development"/>
-</p>
+</p
 
 ### AI, ML & Data Science
 
